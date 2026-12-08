@@ -480,7 +480,7 @@ test("structured tool results get model-visible text when text is omitted", asyn
         .at(-1)!
         .context!.paseoTools!.executeTool("plugin_echo", { text: "structured" }),
     ).toEqual({
-      content: [{ type: "text", text: JSON.stringify({ status: "created" }, null, 2) }],
+      content: [{ type: "text", text: JSON.stringify({ status: "created" }) }],
       structuredContent: { status: "created" },
       isError: undefined,
     });
